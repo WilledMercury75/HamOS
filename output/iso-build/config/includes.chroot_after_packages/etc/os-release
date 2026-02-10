@@ -1,0 +1,12 @@
+PRETTY_NAME="A.HamOS (Alexander Hamilton OS) 24.04"
+NAME="A.HamOS"
+VERSION="24.04 (Hamilton)"
+ID=hamos
+ID_LIKE=ubuntu
+VERSION_ID="24.04"
+HOME_URL="https://github.com/your-org/hamos"
+SUPPORT_URL="https://github.com/your-org/hamos/issues"
+BUG_REPORT_URL="https://github.com/your-org/hamos/issues"
+PRIVACY_POLICY_URL=""
+VERSION_CODENAME=hamilton
+UBUNTU_CODENAME=noble

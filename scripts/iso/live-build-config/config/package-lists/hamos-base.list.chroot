@@ -1,0 +1,9 @@
+# A.HamOS Base packages
+ca-certificates
+curl
+sudo
+vim
+htop
+openssh-client
+gnupg
+less

@@ -1,0 +1,3 @@
+# Force LF line endings for shell scripts (fixes WSL/Linux execution on Windows)
+*.sh text eol=lf
+scripts/iso/live-build-config/auto/* text eol=lf

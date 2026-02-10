@@ -1,0 +1,28 @@
+# A.HamOS GRUB Theme
+# Minimal theme - title only
+
++ boot_menu {
+  left = 30%
+  top = 30%
+  width = 40%
+  height = 50%
+  item_color = "#2d3748"
+  selected_item_color = "#4a5568"
+  item_height = 36
+  item_padding = 8
+  item_spacing = 4
+  icon_width = 0
+  icon_height = 0
+  item_icon_space = 0
+}
+
++ label {
+  text = "A.HamOS"
+  left = 20%
+  top = 15%
+  width = 60%
+  height = 10%
+  align = "center"
+  color = "#2d3748"
+  font = "Unifont Regular 16"
+}

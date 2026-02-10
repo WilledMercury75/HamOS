@@ -1,0 +1,31 @@
+#!/bin/sh
+# A.HamOS live-build auto/config
+# Run with: lb config
+# Generates live-build config for Ubuntu 24.04 Noble with KDE Plasma
+# Options match Ubuntu Noble lb_config (no --image-name, no --debootstrap-options)
+set -e
+
+lb config noauto \
+  --mode ubuntu \
+  --distribution noble \
+  --architectures amd64 \
+  --archive-areas "main universe restricted multiverse" \
+  --linux-flavours generic \
+  --bootloader grub-efi \
+  --binary-images iso-hybrid \
+  --iso-volume "A.HamOS 24.04" \
+  --iso-application "A.HamOS" \
+  --debian-installer none \
+  --firmware-binary true \
+  --firmware-chroot true \
+  --memtest none \
+  --bootstrap-flavour minimal \
+  --mirror-bootstrap "http://archive.ubuntu.com/ubuntu/" \
+  --mirror-chroot "http://archive.ubuntu.com/ubuntu/" \
+  --mirror-chroot-security "http://security.ubuntu.com/ubuntu/" \
+  --mirror-binary "http://archive.ubuntu.com/ubuntu/" \
+  --mirror-binary-security "http://security.ubuntu.com/ubuntu/" \
+  --apt-indices false \
+  --apt-recommends true \
+  --clean \
+  "${@}"
