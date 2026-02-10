@@ -1,73 +1,211 @@
-# A.HamOS (Alexander Hamilton OS)
+=======
+#A.HamOS
+#Alexander Hamilton Operating System
 
-**Security-first, compatibility-driven, multi-paradigm desktop OS.**
+Not throwing away your security.
 
-A.HamOS is a consumer-grade desktop operating system built on Ubuntu LTS, designed to compete with Windows and macOS on usability, performance, security, and compatibility—while remaining transparent and technically honest.
+A.HamOS is a security-first, compatibility-driven desktop operating system built on Ubuntu LTS, designed to compete with Windows and macOS while respecting users, their data, and their time.
 
----
+It combines strong defaults, modern UX, Windows application compatibility, and privacy-focused networking into a single, cohesive platform.
 
-## Identity & Naming
+This is not a remix distro.
+This is infrastructure.
 
-A.HamOS is named after Alexander Hamilton. The rationale is deliberate and documented:
+Why “Alexander Hamilton OS”?
 
-> Hamilton designed foundational infrastructure, not surface-level features. He balanced legacy systems with forward-looking design. He emphasized structure, accountability, and enforcement. He valued clarity over chaos.
+Alexander Hamilton built systems that outlived trends:
 
-This philosophy maps directly to A.HamOS: **strong defaults**, **explicit rules**, **secure foundations**, **compatibility without compromise**.
+Financial infrastructure
 
-**→ Full rationale:** [docs/identity/naming-rationale.md](docs/identity/naming-rationale.md)
+Clear rules
 
----
+Strong enforcement
 
-## Vision
+Compatibility with legacy systems while enabling progress
 
-- **Run Windows software** without inheriting Windows insecurity  
-- **Offer macOS-level polish** without vendor lock-in  
-- **Support familiar UX paradigms** (Hamilton, macOS-inspired, Windows-inspired, Ubuntu-inspired) without fragmenting the system  
-- **Treat privacy as infrastructure**, not a feature  
+A.HamOS follows the same philosophy:
 
----
+Security is enforced, not optional
 
-## Core Pillars
+Rules are explicit
 
-1. **Security Is Enforced** — No silent outbound traffic, no telemetry, mandatory sandboxing, fail-closed behavior  
-2. **Compatibility Without Trust** — Windows apps are guests; compatibility layers are isolated  
-3. **Familiar UX, Unified Identity** — Multiple paradigms, single architecture, consistent A.HamOS identity  
+Compatibility exists without compromising integrity
 
----
+Foundations matter more than surface features
 
-## Documentation
+The name is intentional.
 
-| Document | Path |
-|----------|------|
-| Architecture overview | [docs/architecture/overview.md](docs/architecture/overview.md) |
-| Threat model | [docs/threat-model/threat-model.md](docs/threat-model/threat-model.md) |
-| Identity & naming rationale | [docs/identity/naming-rationale.md](docs/identity/naming-rationale.md) |
-| Theming framework | [docs/ux-themes/theming-framework.md](docs/ux-themes/theming-framework.md) |
+What Makes A.HamOS Different
+🔐 Security by Default
 
----
+No telemetry
 
-## Development Phases
+No silent outbound traffic
 
-| Phase | Status | Focus |
-|-------|--------|-------|
-| 1 | **Current** | Architecture, threat model, identity, theming design |
-| 2 | Pending | Base ISO, branding, installer defaults |
-| 3 | Pending | Security baseline |
-| 4 | Pending | Windows compatibility subsystem |
-| 5 | Pending | Tor-enforced networking |
-| 6 | Pending | Theming implementation |
+Mandatory sandboxing for untrusted apps
 
----
+Fail-closed networking rules
 
-## Repository Structure
+Hardened system services and kernel settings
 
-```
-/docs          Architecture, security, UX, identity, threat model
-/scripts       ISO, hardening, themes, compatibility
-/config        AppArmor, firejail, nftables, desktop profiles
-/assets        Branding, icons, themes
-```
+Security is infrastructure, not a checkbox.
 
----
+🧩 Windows Compatibility — Without Windows Insecurity
 
-*A.HamOS — Structured. Accountable. Enforceable.*
+A.HamOS runs Windows software as a guest, not as a trusted citizen.
+
+Wine + Wine-Staging
+
+Proton
+
+DXVK / VKD3D-Proton
+
+Managed compatibility dispatcher
+
+Strong sandboxing with firejail and network isolation
+
+Windows apps are isolated, monitored, and restricted by default.
+
+🧅 Privacy-Respecting Networking
+
+A.HamOS offers explicit networking modes, including a Tor-enforced mode:
+
+Transparent Tor routing
+
+DNS leak prevention
+
+Kernel-level traffic blocking
+
+Clear visual indicators
+
+No app can silently bypass Tor
+
+Privacy is never implied. It’s enforced.
+
+🎨 Familiar UX, Unified Identity
+
+A.HamOS lets users choose how their desktop feels, without fragmenting the system.
+
+Official UX profiles:
+
+Hamilton (Default) – Clean, modern, authoritative
+
+macOS-inspired – Familiar layout, A.HamOS design language
+
+Windows-inspired – Taskbar workflow, A.HamOS identity
+
+Ubuntu-inspired – GNOME-style flow, refined aesthetic
+
+These are interpretations, not clones.
+Every theme still looks and feels like A.HamOS.
+
+Design Principles
+
+Security is mandatory
+
+Compatibility does not imply trust
+
+UX choice must not affect system integrity
+
+No hidden behavior
+
+No magic
+
+If a feature exists, it’s documented.
+If a tradeoff exists, it’s acknowledged.
+
+Technical Overview
+
+Base: Ubuntu LTS (24.04 preferred)
+
+Desktop Engine: KDE Plasma (single supported core)
+
+App Model: Flatpak preferred
+
+Security: AppArmor, firejail, nftables, systemd hardening
+
+Compatibility: Wine, Proton, DXVK, VKD3D-Proton
+
+Virtualization: Optional QEMU/KVM for edge cases
+
+Project Structure
+/docs
+  /architecture
+  /security
+  /ux-themes
+  /identity
+  /threat-model
+/scripts
+  /iso
+  /hardening
+  /themes
+  /compat
+/config
+  /apparmor
+  /firejail
+  /nftables
+  /desktop-profiles
+/assets
+
+
+Every major decision is documented.
+
+Project Status
+
+🚧 Early Development
+
+Current focus:
+
+Architecture & threat model
+
+Base ISO build pipeline
+
+Security baseline
+
+UX and theming framework
+
+This project is under active design and iteration.
+
+Who Is This For?
+
+Users who want Windows compatibility without Windows
+
+Developers who value clean architecture
+
+Privacy-conscious users who still want a modern desktop
+
+People tired of being the product
+
+Who This Is NOT For
+
+Users who want everything unlocked by default
+
+People expecting 100% Windows compatibility
+
+Anyone okay with silent telemetry
+
+Contributing
+
+Contributions are welcome once core architecture stabilizes.
+
+Before contributing:
+
+Read the threat model
+
+Understand the security posture
+
+Expect enforcement, not exceptions
+
+License
+
+Open source.
+License details forthcoming.
+
+Final Word
+
+A.HamOS is built on a simple belief:
+
+Strong systems don’t ask for trust — they enforce boundaries.
+
+If that resonates with you, you’re in the right place.
+>>>>>>> 528b74fbc6ec0e4a2cfefeb9cfdddd17043f2931
